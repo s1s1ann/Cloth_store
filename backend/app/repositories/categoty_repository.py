@@ -16,8 +16,8 @@ class CategoryRepository:
     def get_by_slug(self, slug: str) -> Optional[Category]:
         return self.db.query(Category).filter(Category.slug == slug).first()
 
-    def create(self, category_date: CategotyCreate) -> Category:
-        db_category = Category(**category_date.model_dump())
+    def create(self, category_data: CategoryCreate) -> Category:
+        db_category = Category(**category_data.model_dump())
         self.db.add(db_category)
         self.db.commit()
         self.db.refresh(db_category)
