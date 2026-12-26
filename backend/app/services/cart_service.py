@@ -5,9 +5,6 @@ from ..schemas.cart import CartResponse, CartItem, CartItemCreate, CartItemUpdat
 from fastapi import HTTPException, status # HTTPException, \
     # status
 
-# откуда item. и quantity и keys() и round()
-# filter(Product.id.in_(product_ids)).all() - это как?
-
 class CartService:
     def __init__(self, db: Session):
         self.product_repository = ProductRepository(db)
