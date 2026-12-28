@@ -14,5 +14,6 @@ pip install pydantic-settings
 git bash:
 source venv/Scripts/activate
 touch __init__.py
+touch static/images/.gitkeep
 
 rest api состоит из:  модель, схема, репозиторий, сервис, роутер (models, schemas, repositories, services, routes)
